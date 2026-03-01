@@ -1,0 +1,30 @@
+# Environment variables
+.env
+
+# Dependencies
+node_modules/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / Compiled files
+js/bundle.js
+js/bundle.js.map
+
+# Logs and runtime files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+server.php
+temp/
+dist/

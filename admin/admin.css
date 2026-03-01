@@ -1,0 +1,157 @@
+/* --- Стили для админ-панели --- */
+
+body {
+    background-color: #1A2A3A; 
+    color: #EEEEEE;
+}
+
+h1, h2 {
+    color: #EEEEEE;
+}
+
+.admin-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.form-container {
+    flex: 1;
+    background: #24374D; 
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: none;
+    border: 1px solid #4a4a4a;
+    align-self: flex-start;
+    max-width: 500px; 
+}
+
+.items-container {
+    flex: 2;
+}
+
+/* --- Стили формы --- */
+
+#add-menu-item-form .form-group {
+    margin-bottom: 15px;
+}
+
+#add-menu-item-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+#add-menu-item-form .form-control {
+    width: 100%;
+    padding: 8px;
+    background: #1A2A3A;
+    border: 1px solid #4a4a4a;
+    border-radius: 4px;
+    color: #EEEEEE;
+}
+
+#add-menu-item-form .form-control:focus {
+    outline: none;
+    border-color: #00A8FF;
+}
+
+textarea.form-control {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* --- Стили списка элементов --- */
+
+.menu__item {
+    display: flex;
+    gap: 15px;
+    background: #24374D; 
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: none;
+    border: 1px solid #4a4a4a;
+    margin-bottom: 15px;
+    align-items: center;
+    width: 550px; 
+}
+
+.menu__item img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.menu__item-content {
+    flex: 1;
+    overflow: hidden; 
+}
+
+.menu__item-content h3 {
+    color: #00A8FF; 
+    margin-bottom: 5px;
+}
+
+.menu__item-content p {
+    font-size: 14px;
+    line-height: 1.4;
+    max-height: 58px; 
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.menu__item-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* --- Стили для кнопок в админке --- */
+
+/* Общие стили для кнопок из style.css будут применены,
+   здесь мы добавляем/переопределяем специфичные для админки */
+
+.btn-primary {
+    width: 100%;
+    background-color: #00A8FF;
+    color: #1A2A3A;
+    border-radius: 4px;
+}
+.btn-primary:hover {
+    background-color: #fff;
+    color: #00A8FF;
+}
+
+.btn-success {
+    width: 100%;
+    background-color: #28a745; /* Зеленый для "Update" */
+    color: #fff;
+    border-radius: 4px;
+}
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.btn-danger {
+    background-color: #dc3545; /* Красный для "Logout" и "Delete" */
+    color: #fff;
+    border-radius: 4px;
+}
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.mt-3 {
+    margin-top: 1rem;
+}
+
+/* Стили для кнопок внутри карточек */
+.menu__item-actions .btn {
+    width: 130px; 
+    height: 35px;
+    font-size: 14px;
+    padding: 0;
+    min-width: auto;
+}

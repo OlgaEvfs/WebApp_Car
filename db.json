@@ -1,0 +1,26 @@
+{
+  "menu": [
+    {
+      "img": "https://images.unsplash.com/photo-1597766353939-9964a3861298?q=80&w=400&auto=format&fit=crop",
+      "altimg": "computer",
+      "title": "Error Scanning",
+      "descr": "Reading and clearing error codes for all electronic systems of the vehicle using dealer-level equipment.",
+      "price": 30
+    },
+    {
+      "img": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?q=80&w=400&auto=format&fit=crop",
+      "altimg": "engine",
+      "title": "Compression Test",
+      "descr": "Checking the mechanical condition of the engine's cylinder-piston group to evaluate real wear.",
+      "price": 50
+    },
+    {
+      "img": "https://images.unsplash.com/photo-1635437536607-b8572f443763?q=80&w=400&auto=format&fit=crop",
+      "altimg": "suspension",
+      "title": "Undercarriage Inspection",
+      "descr": "Comprehensive check of the suspension, braking system, and fluid leaks under the vehicle.",
+      "price": 20
+    }
+  ],
+  "requests": []
+}
